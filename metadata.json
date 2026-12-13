@@ -1,0 +1,6 @@
+{
+  "name": "بروشور ساز و ویرایشگر هوشمند دیجیتال",
+  "description": "سامانه حرفه‌ای ویرایش، بهه‌سازی و ساخت بروشورهای دیجیتال با هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
